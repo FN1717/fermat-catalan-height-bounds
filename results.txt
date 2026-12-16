@@ -1,0 +1,18 @@
+Ten distinct primitive hyperbolic triples verified. Maximum: 902576261010649
+Eq. 8: all four upper bounds verified
+Eq. 6: selected gains and corrected lower bounds verified
+Eq. 15, k=6 log2 M < 98.740
+Eq. 15, k=4 log2 M < 98.598
+Eq. 15, k=4 log2 M < 91.546
+Eq. 15, k=4 log2 M < 53.557
+Eq. 17 log2 M < 133.568
+Eq. 23, q=17 log2 M < 288.727
+Eq. 23, q>=19 log2 M < 246.470
+Section 9: parameter cut N <= 19 follows from Eq. 25 and the height bound
+Trace sieve survivors before final test 15
+All listed local trace obstructions verified. Remaining: 0
+Section 11.2, odd exponent branch: pairs 81896995 hits 0
+Section 6, ordered pairs 28497220983
+Signs 1 1 screened 2919 in range 2835 hits 0
+Signs 1 -1 screened 5814 in range 1474 hits 0
+Signs -1 1 screened 6344 in range 1256 hits 0
